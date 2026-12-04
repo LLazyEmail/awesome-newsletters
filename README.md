@@ -99,6 +99,7 @@ Articles and resources around Demand Curve tactics, on-demand newsletters, and g
 
 Ideas and tactics for growing a subscriber list. Also see the longer scratch notes under [Course / lesson scratch notes](#course--lesson-scratch-notes).
 
+- [Awesome Lead Magnet Ebooks](https://github.com/grades2018/awesome-lead-magnet-ebooks) (curated tools for drafting, designing, and delivering ebook lead magnets)
 - [Email list building ideas](https://www.getresponse.com/blog/email-list-building-ideas) (GetResponse)
 
 High-level tactics collected here:
