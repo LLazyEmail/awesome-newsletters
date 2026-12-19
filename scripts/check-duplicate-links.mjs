@@ -8,7 +8,8 @@ import fs from 'node:fs';
 
 const warnOnly = process.argv.includes('--warn');
 const text = fs.readFileSync('README.md', 'utf8');
-const re = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+// The scheme is case-insensitive (RFC 3986), so `HTTPS://` links count too.
+const re = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/gi;
 const seen = new Map();
 const dupes = [];
 let m;
