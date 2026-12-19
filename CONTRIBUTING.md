@@ -14,7 +14,9 @@ Thanks for helping curate this list. Prefer **small, focused pull requests** tha
 
 ## Suggesting a resource
 
-Open a PR that edits `README.md` (and, once the docs site lands, the matching page under `website/docs/` if applicable). In the PR body, say why the resource belongs here.
+Open a PR that edits `README.md` (and the matching page under `website/docs/` if applicable; the mirrored docs pages are regenerated from the README at build time). In the PR body, say why the resource belongs here.
+
+For the entry checks, the README-to-docs mapping, and the CI workflows, see [`docs/CI.md`](./docs/CI.md).
 
 ## Reporting a broken link
 
