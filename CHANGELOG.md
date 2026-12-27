@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. Dates are d
 
 > 2026-12-27
 
+- [`#149`](https://github.com/LLazyEmail/awesome-newsletters/pull/149) ci: add report-only README table-of-contents check with unit tests — Arthur Tkachenko
 - [`#148`](https://github.com/LLazyEmail/awesome-newsletters/pull/148) test: add unit tests for README checks and website generators — Arthur Tkachenko
 - [`#153`](https://github.com/LLazyEmail/awesome-newsletters/pull/153) chore: migrate auto-rebase to LLazyEmail/pr-rebase — Arthur Tkachenko
 - [`#144`](https://github.com/LLazyEmail/awesome-newsletters/pull/144) ci(auto-rebase): label conflicts, fail on skipped conflicts, report failing checks — Arthur Tkachenko
