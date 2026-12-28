@@ -4,8 +4,12 @@ All notable changes to this project will be documented in this file. Dates are d
 
 ### Unreleased
 
-> 2026-11-28
+> 2026-12-27
 
+- [`#147`](https://github.com/LLazyEmail/awesome-newsletters/pull/147) docs: add contributor and CI guide — Arthur Tkachenko
+- [`#149`](https://github.com/LLazyEmail/awesome-newsletters/pull/149) ci: add report-only README table-of-contents check with unit tests — Arthur Tkachenko
+- [`#148`](https://github.com/LLazyEmail/awesome-newsletters/pull/148) test: add unit tests for README checks and website generators — Arthur Tkachenko
+- [`#153`](https://github.com/LLazyEmail/awesome-newsletters/pull/153) chore: migrate auto-rebase to LLazyEmail/pr-rebase — Arthur Tkachenko
 - [`#144`](https://github.com/LLazyEmail/awesome-newsletters/pull/144) ci(auto-rebase): label conflicts, fail on skipped conflicts, report failing checks — Arthur Tkachenko
 - [`#142`](https://github.com/LLazyEmail/awesome-newsletters/pull/142) ci: use short DA aliases for auto-rebase and awesome-checks — Arthur Tkachenko
 - [`#141`](https://github.com/LLazyEmail/awesome-newsletters/pull/141) ci: prefer documentation-actions short-name aliases — Arthur Tkachenko
@@ -119,6 +123,9 @@ All notable changes to this project will be documented in this file. Dates are d
 - [`#5`](https://github.com/LLazyEmail/awesome-newsletters/pull/5) docs: restructure README with TOC and titled links — Arthur Tkachenko
 - [`#4`](https://github.com/LLazyEmail/awesome-newsletters/pull/4) chore: add MIT LICENSE — Arthur Tkachenko
 - [`#2`](https://github.com/LLazyEmail/awesome-newsletters/pull/2) Update content.md — Arthur Tkachenko
+- [`6d75079`](https://github.com/LLazyEmail/awesome-newsletters/commit/6d75079e7aec4331d6df004ce2556c7437df1e5b) chore: switch auto-rebase to LLazyEmail/pr-rebase — Arthur Tkachenko
+- [`7fbd6a1`](https://github.com/LLazyEmail/awesome-newsletters/commit/7fbd6a1fc86f53ec77aa70747dd72812157bfad1) test: add node:test unit tests for README checks and website generators — petroved
+- [`4f6b2a4`](https://github.com/LLazyEmail/awesome-newsletters/commit/4f6b2a4b7e797729ba1134bccd40cdab87b4c1c2) chore(api): regenerate newsletter catalog JSON — github-actions[bot]
 - [`ec5a3ee`](https://github.com/LLazyEmail/awesome-newsletters/commit/ec5a3ee99636250bee9d45e2fae7f049d6ba4bf5) chore(api): regenerate newsletter catalog JSON — github-actions[bot]
 - [`a415948`](https://github.com/LLazyEmail/awesome-newsletters/commit/a415948ce8c568098ab65b10f2631106d7b23a9b) chore(api): regenerate newsletter catalog JSON — github-actions[bot]
 - [`6354617`](https://github.com/LLazyEmail/awesome-newsletters/commit/6354617e20d35296f4339c9e136dbb7282a81b96) chore(api): regenerate newsletter catalog JSON — github-actions[bot]

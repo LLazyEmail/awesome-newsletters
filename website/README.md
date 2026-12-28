@@ -8,6 +8,7 @@ Docusaurus site for [LLazyEmail/awesome-newsletters](https://github.com/LLazyEma
 | --- | --- |
 | `start` | Local dev server |
 | `build` | Production build |
+| `test:scripts` | Unit tests (`node:test`, no extra dependencies) for the README checks in `../scripts/` and the generators in `scripts/`; runs each script on a throwaway fixture repo |
 | `generate:catalog` | Parse README/docs → `src/data/catalog.json` + `static/api/v1/catalog.json` |
 | `generate:notable-newsletters` | Parse notable profiles → `static/api/v1/notable-newsletters.json` |
 | `generate:metrics` | Link counts → `static/api/v1/metrics.json` (also runs in `prebuild`) |

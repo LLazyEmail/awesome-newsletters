@@ -1,0 +1,32 @@
+name: Script unit tests
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'website/scripts/**'
+      - 'website/test/**'
+      - 'website/package.json'
+      - '.github/workflows/script-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'website/scripts/**'
+      - 'website/test/**'
+      - 'website/package.json'
+      - '.github/workflows/script-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test-scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm run test:scripts
+        working-directory: website
