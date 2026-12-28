@@ -8,8 +8,10 @@ description: "Curated resources: Ops & deliverability"
 
 - Related private/experiment repo: [atherdon/newsletters](https://github.com/atherdon/newsletters)
 - [Burner email providers list](https://github.com/wesbos/burner-email-providers) (also see historical gist [michenriksen/8710649](https://gist.github.com/michenriksen/8710649) — ⚠️ gist 404 when checked 2026-10-29; prefer wesbos list above)
+- [DMARC-Check](https://dmarc.moersbergerit.de/en/) — Check a sending domain’s SPF, DKIM and DMARC records before sending a newsletter. Built by the submitter.
 - [docker-sendy](https://github.com/emmanuelvisage/docker-sendy)
 - [Google Apps CheckMX](https://toolbox.googleapps.com/apps/checkmx/check?domain=noonifications.tech&dkim_selector=)
+- [Mailcheck](https://mailcheck.moersbergerit.de/en/) — Flag disposable email addresses and common typos at signup. The API allows 500 free checks per day without a key. Built by the submitter.
 - [Postmark Spamcheck](https://spamcheck.postmarkapp.com/)
 - [Sendy API](https://sendy.co/api)
 - [Sendy forum: custom redirect after signup](https://sendy.co/forum/discussion/15114/custom-redirect-after-signup-form-submission)
