@@ -115,9 +115,17 @@ lychee --no-progress --accept 200,204,206,403,429 README.md notes/**
 # Website (Node >= 20)
 cd website
 npm ci
+npm run test:scripts
+node --test test/scripts/content-integrity.test.mjs
 npm run build      # runs generate:docs-from-readme and generate:metrics first
 npm run typecheck
 npm start          # local dev server
 ```
 
 `npm run build` regenerates the mirrored docs pages and updates the `generatedAt` timestamp in `website/static/api/v1/metrics.json`. Check `git status` afterwards and do not commit timestamp-only changes.
+
+## Website content integrity tests
+
+Run `node --test website/test/scripts/content-integrity.test.mjs` from the repository root (Node >= 20, no dependencies or network required). These tests check front matter, sidebar coverage, catalog and public API data, and internal links and anchors. They regenerate docs and API data in a temporary copy, because contributors do not need to commit refreshed generated files, and leave the working tree unchanged.
+
+The tests run in CI as an additional step of `.github/workflows/script-tests.yml` whenever a pull request or a push to `main` changes the README, notes, scripts, website, or that workflow.

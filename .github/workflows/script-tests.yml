@@ -4,17 +4,17 @@ on:
   pull_request:
     paths:
       - 'scripts/**'
-      - 'website/scripts/**'
-      - 'website/test/**'
-      - 'website/package.json'
+      - 'README.md'
+      - 'notes/**'
+      - 'website/**'
       - '.github/workflows/script-tests.yml'
   push:
     branches: [main]
     paths:
       - 'scripts/**'
-      - 'website/scripts/**'
-      - 'website/test/**'
-      - 'website/package.json'
+      - 'README.md'
+      - 'notes/**'
+      - 'website/**'
       - '.github/workflows/script-tests.yml'
 
 permissions:
@@ -29,4 +29,7 @@ jobs:
         with:
           node-version: '20'
       - run: npm run test:scripts
+        working-directory: website
+      - name: Catalog and docs integrity tests
+        run: node --test test/scripts/content-integrity.test.mjs
         working-directory: website
