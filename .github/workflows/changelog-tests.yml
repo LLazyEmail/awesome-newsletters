@@ -1,0 +1,31 @@
+name: Changelog generator tests
+
+on:
+  pull_request:
+    paths:
+      - 'website/scripts/generate-changelog.mjs'
+      - 'website/test/scripts/changelog.test.mjs'
+      - 'website/test/scripts/helpers.mjs'
+      - '.github/workflows/changelog-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'website/scripts/generate-changelog.mjs'
+      - 'website/test/scripts/changelog.test.mjs'
+      - 'website/test/scripts/helpers.mjs'
+      - '.github/workflows/changelog-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  changelog-tests:
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-npm-script-check.yml@v2
+    with:
+      working-directory: website
+      node-version: '20'
+      install-command: ''
+      package-manager-cache: ''
+      run-command: node --test test/scripts/changelog.test.mjs
+      job-name: changelog-tests
